@@ -1,0 +1,27 @@
+﻿# Build outputs
+/build/
+/build_local/
+
+# CMake intermediates
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# Runtime/editor artifacts
+imgui.ini
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
